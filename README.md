@@ -1,16 +1,140 @@
-# student_oo
+# 📚 student_oo – Student Verification & Attendance System  
+### *(Flutter · Admin Panel · Geofencing · Attendance Tracking)*
 
-A new Flutter project.
+---
 
-## Getting Started
+## 🚀 Overview  
+**student_oo** ek modern Flutter-based **student verification, location tracking, and attendance management system** hai.  
+Isme Student, Admin, aur Super Admin ke alag dashboards aur functionalities di gayi hain.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## ✨ Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### 👨‍🎓 Student Features
+- Student Login (ID + Roll Number)
+- Profile Verification + Editing
+- Profile Photo Upload
+- Live Selfie Capture
+- Mock GPS Location Send
+- Attendance visible to admin
+- Last Sent Location Display
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+### 🛡️ Admin Features
+- Create Student Record
+- Mark Attendance
+- View All Students
+- Verify Student Information
+- See Student’s Last Location
+- Smooth Glassmorphism Dashboard
+
+---
+
+### 👑 Super Admin Features
+- Create Admin & Super Admin accounts
+- Set Geofence radius + coordinates
+- Manage all students & admins
+- View attendance + location summary
+
+---
+
+## 🔐 Login Credentials (Mock Testing)
+
+### 🧑‍🎓 Student  
+Password: password
+
+shell
+Copy code
+
+### 🛡️ Admin  
+ID: ad201
+Password: adminpass
+
+shell
+Copy code
+
+### 👑 Super Admin  
+ID: sa101
+Password: adminpass
+
+yaml
+Copy code
+
+---
+
+## 🎨 UI Highlights
+- Beautiful Glassmorphism UI  
+- Material 3 design  
+- Smooth animations  
+- Clean gradients  
+- Modern fonts  
+
+---
+
+## 🏗 Project Structure
+lib/
+├── models/
+├── screens/
+├── components/
+├── data/
+└── main.dart
+
+yaml
+Copy code
+
+---
+
+## 📡 GPS & Geofencing System
+
+Super Admin set karta hai:
+
+- Latitude  
+- Longitude  
+- Radius (meters)
+
+System automatically:
+- Mock GPS generate karta hai  
+- Student ka last location store karta hai  
+- Admin dashboard par show karta hai  
+
+---
+
+## 📊 Attendance System
+
+Admin:
+- Student ID search karta hai  
+- Attendance mark karta hai  
+- Duplicate attendance allowed nahi  
+- Student list me attendance count visible  
+
+---
+
+## 🧪 Tech Stack
+
+| Feature | Technology |
+|--------|------------|
+| UI | Flutter Material 3 |
+| Fonts | Google Fonts |
+| Storage | In-Memory Mock DB |
+| State Mgmt | ValueNotifier |
+| Images | Image Picker |
+| Location | Mock Generator |
+
+---
+
+## ▶️ Run This Project
+
+### 1️⃣ Clone Repository
+```bash
+git clone https://github.com/Ashu2060/student_oo.git
+cd student_oo
+2️⃣ Install Packages
+bash
+Copy code
+flutter pub get
+3️⃣ Run App
+bash
+Copy code
+flutter run
